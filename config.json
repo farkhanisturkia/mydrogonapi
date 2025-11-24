@@ -1,0 +1,14 @@
+{
+    "app": {
+        "document_root": "./",
+        "file_types": ["jpg", "png", "gif", "html", "js", "css", "txt"],
+        "threads_num": 4
+    },
+    "listeners": [
+        {
+            "address": "0.0.0.0",
+            "port": 8080
+        }
+    ],
+    "db_clients": []
+}
